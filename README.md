@@ -101,17 +101,16 @@ A full-featured, modern shopping platform built for performance and scale.
 
 ---
 
-
-## 🤝 Connect & Collaborate
+## Connect & Collaborate
 
 I am always open to discussing new projects, creative ideas, or opportunities to be part of something amazing.
 
-- <i class="fa-brands fa-github"></i> **GitHub:** [github.com/Paras367](https://github.com/Paras367)
-- <i class="fa-brands fa-instagram"></i> **Instagram:** [@official_parasd1](https://www.instagram.com/official_parasd1/)
-- <i class="fa-solid fa-globe"></i> **SoftwareLabs:** [softwarelabs.vercel.app](https://softwarelabs.vercel.app/)
-- <i class="fa-solid fa-user"></i> **Portfolio:** [paras367.github.io](https://paras367.github.io/)
-- <i class="fa-solid fa-graduation-cap"></i> **ORCID:** [0009-0007-4878-3410](https://orcid.org/0009-0007-4878-3410)
-- <i class="fa-solid fa-envelope"></i> **Email:** [dhimanparas605@gmail.com](mailto:dhimanparas605@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paras367)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/official_parasd1/)
+[![SoftwareLabs](https://img.shields.io/badge/SoftwareLabs-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://softwarelabs.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://paras367.github.io/)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-4878-3410)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhimanparas605@gmail.com)
 
 
 > 💡 *"Build with purpose. Design with intent. Ship what matters."*
