@@ -5,35 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CYBER CORE // ADVANCED SYSTEM INTERFACE v2.0</title>
 
-
-  <meta http-equiv="X-Frame-Options" content="DENY">
-  <meta http-equiv="Referrer-Policy" content="no-referrer">
-
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Referrer-Policy" content="no-referrer">
     
-  <meta name="title" content="CYBER CORE // ADVANCED SYSTEM INTERFACE v2.0">
-  <meta name="description" content="Paras Dhiman - Student programmer specializing in Python development, educational apps, and interactive web experiences. Explore my projects including neural network visualizers and educational tools.">
-  <meta name="keywords" content="Paras Dhiman, Python developer, Tkinter apps, educational software, web development, JavaScript, student programmer, portfolio, interactive apps, neural network, Chandigarh developer">
-  <meta name="author" content="Paras Dhiman">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  <meta name="revisit-after" content="7 days">
-  
-
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://softwarelabs.lovable.app">
-  <meta property="og:title" content="Paras Dhiman | Python Developer & Creative Coder">
-  <meta property="og:description" content="Student programmer building educational Python apps, simulations, and interactive web experiences.">
-  <meta property="og:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/spXYxfHil7XwwnqrLm7ykYdhEGm2/uploads/1759840010946-softwarelabs2.png">
-  
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://softwarelabs.lovable.app">
-  <meta property="twitter:title" content="Paras Dhiman | Python Developer & Creative Coder">
-  <meta property="twitter:description" content="Student programmer building educational Python apps, simulations, and interactive web experiences.">
-  <meta property="twitter:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/spXYxfHil7XwwnqrLm7ykYdhEGm2/uploads/1759840010946-softwarelabs2.png">
-  
-  <meta name="contact" content="softwarelabschd@gmail.com">
-  <meta name="geo.region" content="IN-CH">
-  <meta name="geo.placename" content="Chandigarh">
+    <meta name="title" content="CYBER CORE // ADVANCED SYSTEM INTERFACE v2.0">
+    <meta name="description" content="Paras Dhiman - Student programmer specializing in Python development, educational apps, and interactive web experiences. Explore my projects including neural network visualizers and educational tools.">
+    <meta name="keywords" content="Paras Dhiman, Python developer, Tkinter apps, educational software, web development, JavaScript, student programmer, portfolio, interactive apps, neural network, Chandigarh developer">
+    <meta name="author" content="Paras Dhiman">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://softwarelabs.lovable.app">
+    <meta property="og:title" content="Paras Dhiman | Python Developer & Creative Coder">
+    <meta property="og:description" content="Student programmer building educational Python apps, simulations, and interactive web experiences.">
+    <meta property="og:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/spXYxfHil7XwwnqrLm7ykYdhEGm2/uploads/1759840010946-softwarelabs2.png">
+    
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://softwarelabs.lovable.app">
+    <meta property="twitter:title" content="Paras Dhiman | Python Developer & Creative Coder">
+    <meta property="twitter:description" content="Student programmer building educational Python apps, simulations, and interactive web experiences.">
+    <meta property="twitter:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/spXYxfHil7XwwnqrLm7ykYdhEGm2/uploads/1759840010946-softwarelabs2.png">
+    
+    <meta name="contact" content="softwarelabschd@gmail.com">
+    <meta name="geo.region" content="IN-CH">
+    <meta name="geo.placename" content="Chandigarh">
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&family=Russo+One&family=Teko:wght@300;400;500;600;700&family=Exo+2:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -719,6 +716,242 @@
             color: var(--neon-orange);
         }
 
+        /* GitHub Integration Styles */
+        .github-section {
+            grid-column: 1 / -1;
+            margin-bottom: 3rem;
+        }
+
+        .github-profile {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid var(--neon-cyan);
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .github-profile::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 249, 0.1), transparent);
+            animation: hologramScan 4s linear infinite;
+        }
+
+        .github-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--neon-cyan);
+            box-shadow: 0 0 25px rgba(0, 255, 249, 0.6);
+            position: relative;
+            z-index: 2;
+            transition: transform 0.3s ease;
+        }
+
+        .github-avatar:hover {
+            transform: scale(1.05) rotate(5deg);
+        }
+
+        .github-info {
+            position: relative;
+            z-index: 2;
+            flex: 1;
+        }
+
+        .github-info h3 {
+            font-family: 'Russo One', sans-serif;
+            color: var(--neon-cyan);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 10px rgba(0, 255, 249, 0.5);
+        }
+
+        .github-info p {
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            font-family: 'Exo 2', sans-serif;
+        }
+
+        .github-stats {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .github-stat {
+            text-align: center;
+            padding: 0.5rem 1rem;
+            background: rgba(0, 255, 65, 0.05);
+            border: 1px solid rgba(0, 255, 65, 0.3);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .github-stat:hover {
+            background: rgba(0, 255, 65, 0.15);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 255, 65, 0.2);
+        }
+
+        .github-stat-value {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.8rem;
+            color: var(--neon-green);
+            text-shadow: 0 0 10px var(--neon-green);
+        }
+
+        .github-stat-label {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.7);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 0.2rem;
+        }
+
+        .github-repos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .repo-card {
+            background: linear-gradient(135deg, rgba(139, 0, 255, 0.05) 0%, rgba(0, 0, 0, 0.8) 100%);
+            border: 1px solid var(--neon-purple);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .repo-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--neon-purple), var(--neon-pink));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .repo-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(139, 0, 255, 0.3);
+            border-color: var(--neon-pink);
+        }
+
+        .repo-card:hover::after {
+            transform: scaleX(1);
+        }
+
+        .repo-name {
+            font-family: 'Russo One', sans-serif;
+            color: var(--neon-pink);
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .repo-desc {
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+            font-family: 'Exo 2', sans-serif;
+        }
+
+        .repo-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            color: var(--neon-cyan);
+            margin-bottom: 1rem;
+            font-family: 'Teko', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .repo-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--neon-green);
+            text-decoration: none;
+            font-weight: bold;
+            font-family: 'Exo 2', sans-serif;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border: 1px solid var(--neon-green);
+            border-radius: 5px;
+            background: rgba(0, 255, 65, 0.05);
+        }
+
+        .repo-link:hover {
+            background: var(--neon-green);
+            color: var(--dark-bg);
+            box-shadow: 0 0 15px var(--neon-green);
+        }
+
+        .readme-card {
+            grid-column: 1 / -1;
+            background: rgba(0, 0, 0, 0.7);
+            border: 1px dashed var(--neon-cyan);
+        }
+
+        .readme-card .repo-desc {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            color: var(--neon-cyan);
+            white-space: pre-wrap;
+            max-height: 250px;
+            overflow-y: auto;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--neon-cyan);
+        }
+
+        .readme-card .repo-desc::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .readme-card .repo-desc::-webkit-scrollbar-thumb {
+            background: var(--neon-cyan);
+            border-radius: 3px;
+        }
+
+        .loading-spinner {
+            text-align: center;
+            padding: 3rem;
+            color: var(--neon-cyan);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            animation: pulse 1.5s infinite;
+            grid-column: 1 / -1;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; text-shadow: 0 0 5px var(--neon-cyan); }
+            50% { opacity: 1; text-shadow: 0 0 20px var(--neon-cyan); }
+        }
+
         /* Footer */
         .cyber-footer {
             background: linear-gradient(135deg, rgba(0, 0, 0, 0.95) 0%, rgba(10, 10, 10, 0.98) 100%);
@@ -801,20 +1034,34 @@
             text-shadow: 0 0 15px var(--neon-purple);
         }
 
+        .footer-links {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+
         .footer-link {
-            display: inline-block;
-            margin-top: 0.5rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
             color: var(--neon-cyan);
             text-decoration: none;
             font-family: 'Teko', sans-serif;
             font-size: 1.2rem;
             letter-spacing: 1px;
             transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border: 1px solid transparent;
+            border-radius: 5px;
         }
 
         .footer-link:hover {
             color: var(--neon-pink);
             text-shadow: 0 0 10px var(--neon-pink);
+            border-color: var(--neon-pink);
+            background: rgba(255, 0, 110, 0.1);
         }
 
         .footer-credits {
@@ -836,6 +1083,15 @@
             .features-grid,
             .system-monitor {
                 grid-template-columns: 1fr;
+            }
+
+            .github-profile {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .github-stats {
+                justify-content: center;
             }
 
             .holo-grid {
@@ -950,6 +1206,30 @@
             </div>
         </section>
 
+        <!-- GitHub Integration Section -->
+        <section class="cyber-card github-section">
+            <div class="card-header">
+                <h3 class="card-title"><i class="fab fa-github"></i> GitHub Nexus</h3>
+                <span class="card-icon" style="font-size: 1rem; color: var(--neon-green); animation: none;">LIVE API FEED</span>
+            </div>
+            <div class="card-content">
+                <div id="github-profile" class="github-profile">
+                    <div class="loading-spinner"><i class="fas fa-satellite-dish fa-spin"></i> Establishing secure connection to GitHub API...</div>
+                </div>
+                
+                <div id="github-readme" class="github-repos-grid" style="margin-bottom: 2rem;">
+                    <!-- README will be injected here -->
+                </div>
+
+                <h4 style="font-family: 'Russo One', sans-serif; color: var(--neon-purple); margin-bottom: 1rem; letter-spacing: 2px;">
+                    <i class="fas fa-folder-open"></i> ACTIVE PROJECTS
+                </h4>
+                <div id="github-repos" class="github-repos-grid">
+                    <!-- Repositories will be injected here -->
+                </div>
+            </div>
+        </section>
+
         <!-- Dashboard Grid -->
         <div class="dashboard-grid">
             <!-- Wave Visualizer Card -->
@@ -972,9 +1252,7 @@
                     <i class="fas fa-stream card-icon"></i>
                 </div>
                 <div class="card-content">
-                    <div class="data-stream" id="dataStream">
-                 
-                    </div>
+                    <div class="data-stream" id="dataStream"></div>
                     <button class="cyber-button" onclick="toggleDataStream()">
                         <i class="fas fa-play"></i> Start Stream
                     </button>
@@ -997,9 +1275,7 @@
                                 <div class="term-btn green"></div>
                             </div>
                         </div>
-                        <div class="terminal-body" id="terminalBody">
-                           
-                        </div>
+                        <div class="terminal-body" id="terminalBody"></div>
                     </div>
                 </div>
             </div>
@@ -1068,9 +1344,17 @@
             <div class="footer-creator">
                 <div class="creator-label">Developed By</div>
                 <div class="creator-name">PARAS DHIMAN</div>
-                <a href="https://softwarelabs.lovable.app" target="_blank" class="footer-link">
-                    <i class="fas fa-globe"></i> softwarelabs.lovable.app
-                </a>
+                <div class="footer-links">
+                    <a href="https://softwarelabs.lovable.app" target="_blank" class="footer-link" title="SoftwareLabs">
+                        <i class="fas fa-globe"></i> SoftwareLabs
+                    </a>
+                    <a href="https://www.instagram.com/official_parasd1" target="_blank" class="footer-link" title="Instagram" style="color: #E1306C; text-shadow: 0 0 10px rgba(225, 48, 108, 0.5);">
+                        <i class="fab fa-instagram"></i> @official_parasd1
+                    </a>
+                    <a href="https://github.com/ParasDhiman" target="_blank" class="footer-link" title="GitHub">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
             </div>
 
             <div class="footer-credits">
@@ -1100,7 +1384,6 @@
             cursor.style.left = cursorX + 'px';
             cursor.style.top = cursorY + 'px';
             
-            // Create trail
             if (Math.random() > 0.8) {
                 createCursorTrail(cursorX, cursorY);
             }
@@ -1114,7 +1397,6 @@
             trail.style.left = x + 'px';
             trail.style.top = y + 'px';
             document.body.appendChild(trail);
-            
             setTimeout(() => trail.remove(), 500);
         }
 
@@ -1134,27 +1416,15 @@
                 particleSystem.appendChild(particle);
             }
         }
-
         createParticles();
 
         // System Time
         function updateSystemTime() {
             const now = new Date();
-            const timeString = now.toLocaleTimeString('en-US', { 
-                hour12: false, 
-                hour: '2-digit', 
-                minute: '2-digit', 
-                second: '2-digit' 
-            });
-            const dateString = now.toLocaleDateString('en-US', {
-                year: 'numeric',
-                month: 'short',
-                day: '2-digit'
-            });
-            document.getElementById('systemTime').textContent = 
-                `SYSTEM TIME: ${dateString} ${timeString}`;
+            const timeString = now.toLocaleTimeString('en-US', { hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            const dateString = now.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: '2-digit' });
+            document.getElementById('systemTime').textContent = `SYSTEM TIME: ${dateString} ${timeString}`;
         }
-
         setInterval(updateSystemTime, 1000);
         updateSystemTime();
 
@@ -1165,13 +1435,10 @@
                 if (!startTimestamp) startTimestamp = timestamp;
                 const progress = Math.min((timestamp - startTimestamp) / duration, 1);
                 element.textContent = Math.floor(progress * (end - start) + start);
-                if (progress < 1) {
-                    window.requestAnimationFrame(step);
-                }
+                if (progress < 1) window.requestAnimationFrame(step);
             };
             window.requestAnimationFrame(step);
         }
-
         document.querySelectorAll('.holo-value').forEach(el => {
             const target = parseInt(el.getAttribute('data-target'));
             animateValue(el, 0, target, 2000);
@@ -1188,13 +1455,11 @@
                 container.appendChild(bar);
             }
         }
-
         createWaveVisualizer();
 
         // Data Stream
         let streamInterval;
         let isStreaming = false;
-
         const dataTypes = [
             '[NETWORK] Packet received from 192.168.1.',
             '[SECURITY] Firewall rule updated',
@@ -1217,11 +1482,7 @@
             const randomValue = Math.floor(Math.random() * 255);
             line.textContent = `[${timestamp}] ${randomData}${randomValue}`;
             stream.insertBefore(line, stream.firstChild);
-            
-            // Keep only last 50 lines
-            while (stream.children.length > 50) {
-                stream.removeChild(stream.lastChild);
-            }
+            while (stream.children.length > 50) stream.removeChild(stream.lastChild);
         }
 
         function toggleDataStream() {
@@ -1264,14 +1525,12 @@
                     terminal.scrollTop = terminal.scrollHeight;
                 }, cmd.delay);
             });
-            
             setTimeout(() => {
                 const cursor = document.createElement('span');
                 cursor.className = 'typing-cursor';
                 terminal.appendChild(cursor);
             }, terminalCommands[terminalCommands.length - 1].delay + 500);
         }
-
         populateTerminal();
 
         // Progress Rings Animation
@@ -1284,80 +1543,45 @@
             text.textContent = percentage + '%';
         }
 
-        // Simulate dynamic updates
         setInterval(() => {
-            const cpuUsage = Math.floor(Math.random() * 20) + 70;
-            const memoryUsage = Math.floor(Math.random() * 20) + 60;
-            const networkUsage = Math.floor(Math.random() * 30) + 40;
-            const securityLevel = Math.floor(Math.random() * 10) + 85;
-            
-            updateRing('cpuRing', 'cpuText', cpuUsage);
-            updateRing('memoryRing', 'memoryText', memoryUsage);
-            updateRing('networkRing', 'networkText', networkUsage);
-            updateRing('securityRing', 'securityText', securityLevel);
+            updateRing('cpuRing', 'cpuText', Math.floor(Math.random() * 20) + 70);
+            updateRing('memoryRing', 'memoryText', Math.floor(Math.random() * 20) + 60);
+            updateRing('networkRing', 'networkText', Math.floor(Math.random() * 30) + 40);
+            updateRing('securityRing', 'securityText', Math.floor(Math.random() * 10) + 85);
         }, 3000);
 
         // Feature Activation
         function activateFeature(featureName) {
             const notification = document.createElement('div');
             notification.style.cssText = `
-                position: fixed;
-                top: 20px;
-                right: 20px;
+                position: fixed; top: 20px; right: 20px;
                 background: linear-gradient(135deg, rgba(0, 255, 249, 0.9), rgba(139, 0, 255, 0.9));
-                color: white;
-                padding: 1rem 2rem;
-                border-radius: 10px;
-                font-family: 'Exo 2', sans-serif;
-                font-size: 1.1rem;
-                font-weight: 600;
-                z-index: 10001;
-                box-shadow: 0 10px 30px rgba(0, 255, 249, 0.5);
+                color: white; padding: 1rem 2rem; border-radius: 10px;
+                font-family: 'Exo 2', sans-serif; font-size: 1.1rem; font-weight: 600;
+                z-index: 10001; box-shadow: 0 10px 30px rgba(0, 255, 249, 0.5);
                 animation: slideIn 0.5s ease;
             `;
             notification.innerHTML = `<i class="fas fa-check-circle"></i> ${featureName} Activated!`;
             document.body.appendChild(notification);
-            
             setTimeout(() => {
                 notification.style.animation = 'slideOut 0.5s ease';
                 setTimeout(() => notification.remove(), 500);
             }, 3000);
         }
 
-        // Add animation keyframes
         const style = document.createElement('style');
         style.textContent = `
-            @keyframes slideIn {
-                from {
-                    transform: translateX(400px);
-                    opacity: 0;
-                }
-                to {
-                    transform: translateX(0);
-                    opacity: 1;
-                }
-            }
-            @keyframes slideOut {
-                from {
-                    transform: translateX(0);
-                    opacity: 1;
-                }
-                to {
-                    transform: translateX(400px);
-                    opacity: 0;
-                }
-            }
+            @keyframes slideIn { from { transform: translateX(400px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+            @keyframes slideOut { from { transform: translateX(0); opacity: 1; } to { transform: translateX(400px); opacity: 0; } }
         `;
         document.head.appendChild(style);
 
         // Easter Egg: Konami Code
         let konamiCode = [];
         const konamiSequence = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
-
         document.addEventListener('keydown', (e) => {
             konamiCode.push(e.key);
             konamiCode = konamiCode.slice(-10);
-            
             if (konamiCode.join(',') === konamiSequence.join(',')) {
                 document.body.style.animation = 'rainbow 2s linear infinite';
                 setTimeout(() => {
@@ -1366,15 +1590,105 @@
                 }, 2000);
             }
         });
-
         const rainbowStyle = document.createElement('style');
-        rainbowStyle.textContent = `
-            @keyframes rainbow {
-                0% { filter: hue-rotate(0deg); }
-                100% { filter: hue-rotate(360deg); }
-            }
-        `;
+        rainbowStyle.textContent = `@keyframes rainbow { 0% { filter: hue-rotate(0deg); } 100% { filter: hue-rotate(360deg); } }`;
         document.head.appendChild(rainbowStyle);
+
+        // ==========================================
+        // GITHUB INTEGRATION
+        // ==========================================
+        // ⚠️ UPDATE THIS TO YOUR ACTUAL GITHUB USERNAME IF DIFFERENT
+        const githubUsername = 'Paras367'; 
+
+        async function initGitHubIntegration() {
+            const profileContainer = document.getElementById('github-profile');
+            const reposContainer = document.getElementById('github-repos');
+            const readmeContainer = document.getElementById('github-readme');
+
+            try {
+                // 1. Fetch Profile Data
+                const profileRes = await fetch(`https://api.github.com/users/${githubUsername}`);
+                if (!profileRes.ok) throw new Error('User not found');
+                const profile = await profileRes.json();
+
+                profileContainer.innerHTML = `
+                    <img src="${profile.avatar_url}" alt="${profile.login}" class="github-avatar">
+                    <div class="github-info">
+                        <h3>${profile.name || profile.login} <span style="font-size: 0.8rem; color: var(--neon-green);">@${profile.login}</span></h3>
+                        <p>${profile.bio || 'Creative coder and software developer building the future.'}</p>
+                        <div class="github-stats">
+                            <div class="github-stat">
+                                <div class="github-stat-value">${profile.public_repos}</div>
+                                <div class="github-stat-label">Projects</div>
+                            </div>
+                            <div class="github-stat">
+                                <div class="github-stat-value">${profile.followers}</div>
+                                <div class="github-stat-label">Followers</div>
+                            </div>
+                            <div class="github-stat">
+                                <div class="github-stat-value">${profile.following}</div>
+                                <div class="github-stat-label">Following</div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                // 2. Fetch Repositories
+                const reposRes = await fetch(`https://api.github.com/users/${githubUsername}/repos?sort=updated&per_page=6`);
+                const repos = await reposRes.json();
+
+                reposContainer.innerHTML = repos.map(repo => `
+                    <div class="repo-card">
+                        <div class="repo-name">
+                            <i class="fas fa-folder-open"></i> ${repo.name}
+                        </div>
+                        <div class="repo-desc">${repo.description || 'No description provided.'}</div>
+                        <div class="repo-meta">
+                            <span><i class="fas fa-star"></i> ${repo.stargazers_count}</span>
+                            <span><i class="fas fa-code"></i> ${repo.language || 'Code'}</span>
+                            <span><i class="fas fa-sync"></i> ${new Date(repo.updated_at).toLocaleDateString()}</span>
+                        </div>
+                        <a href="${repo.html_url}" target="_blank" class="repo-link">
+                            Access Repository <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                `).join('');
+
+                // 3. Fetch Profile README (if exists)
+                try {
+                    const readmeRes = await fetch(`https://raw.githubusercontent.com/${githubUsername}/${githubUsername}/main/README.md`);
+                    if (readmeRes.ok) {
+                        const readmeText = await readmeRes.text();
+                        const cleanReadme = readmeText.replace(/^#{1,6}\s/gm, '').substring(0, 600);
+                        readmeContainer.innerHTML = `
+                            <div class="repo-card readme-card">
+                                <div class="repo-name"><i class="fas fa-file-code"></i> Profile README Preview</div>
+                                <div class="repo-desc">${cleanReadme}${readmeText.length > 600 ? '...' : ''}</div>
+                                <a href="https://github.com/${githubUsername}/${githubUsername}" target="_blank" class="repo-link" style="margin-top: 1rem; display: inline-block;">
+                                    View Full README <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        `;
+                    } else {
+                        readmeContainer.innerHTML = `<div class="repo-card readme-card"><div class="repo-desc" style="color: var(--neon-orange);"><i class="fas fa-info-circle"></i> Profile README not found. Create a repository named "${githubUsername}" with a README.md to display it here.</div></div>`;
+                    }
+                } catch (e) {
+                    readmeContainer.innerHTML = `<div class="repo-card readme-card"><div class="repo-desc" style="color: var(--neon-orange);"><i class="fas fa-info-circle"></i> Could not load README. Ensure you have a profile repository.</div></div>`;
+                }
+
+            } catch (error) {
+                console.error('GitHub Integration Error:', error);
+                profileContainer.innerHTML = `
+                    <div class="loading-spinner" style="color: var(--neon-pink);">
+                        <i class="fas fa-exclamation-triangle"></i> Connection Failed<br>
+                        <small>Update the 'githubUsername' variable in the script to your actual GitHub username.</small>
+                    </div>
+                `;
+            }
+        }
+
+        // Initialize GitHub Integration on load
+        document.addEventListener('DOMContentLoaded', initGitHubIntegration);
     </script>
 </body>
 </html>
