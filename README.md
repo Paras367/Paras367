@@ -101,15 +101,18 @@ A full-featured, modern shopping platform built for performance and scale.
 
 ---
 
+
 ## 🤝 Connect & Collaborate
 
-I am always open to discussing new projects, creative ideas, or opportunities to be part of something amazing. 
+I am always open to discussing new projects, creative ideas, or opportunities to be part of something amazing.
 
-- 💻 **GitHub:** [github.com/Paras367](https://github.com/Paras367)
-- 🌐 **SoftwareLabs:** [softwarelabs.vercel.app](https://softwarelabs.vercel.app/)
-- 🌍 **Portfolio:** [paras367.github.io](https://paras367.github.io/)
-- 🎓 **ORCID:** [0009-0007-4878-3410](https://orcid.org/0009-0007-4878-3410)
-- 📧 **Email:** [dhimanparas605@gmail.com](mailto:dhimanparas605@gmail.com)
+- <i class="fa-brands fa-github"></i> **GitHub:** [github.com/Paras367](https://github.com/Paras367)
+- <i class="fa-brands fa-instagram"></i> **Instagram:** [@official_parasd1](https://www.instagram.com/official_parasd1/)
+- <i class="fa-solid fa-globe"></i> **SoftwareLabs:** [softwarelabs.vercel.app](https://softwarelabs.vercel.app/)
+- <i class="fa-solid fa-user"></i> **Portfolio:** [paras367.github.io](https://paras367.github.io/)
+- <i class="fa-solid fa-graduation-cap"></i> **ORCID:** [0009-0007-4878-3410](https://orcid.org/0009-0007-4878-3410)
+- <i class="fa-solid fa-envelope"></i> **Email:** [dhimanparas605@gmail.com](mailto:dhimanparas605@gmail.com)
+
 
 > 💡 *"Build with purpose. Design with intent. Ship what matters."*
 
